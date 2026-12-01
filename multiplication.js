@@ -1,19 +1,7 @@
-let startingPoint = 1;
-while (startingPoint <= 20) {
-   ;
-    startingPoint *= 15;
+const multi = 2;
+let index = 1, result = 0;
+while (result <= 1000) {
+  result = multi * index;
+  console.log(` ${result} * ${index} `);
+  index++
 }
-
-
-let startingPoint = 2;
-while (startingPoint <= 20) {
-    console.log(startingPoint);
-    startingPoint *= 15;
-}
-
-
-
-
-
-
-
